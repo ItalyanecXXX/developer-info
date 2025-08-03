@@ -4,7 +4,7 @@ export interface InfoItemProps {
   icon: React.ReactNode,
   text?: string | null,
   isLink?: boolean,
- }
+}
 
 export const InfoItem = ({icon, text, isLink }: InfoItemProps) => {
   const currentText = text || 'Not Avaiable';
@@ -25,7 +25,7 @@ export const InfoItem = ({icon, text, isLink }: InfoItemProps) => {
           rel="noreferrer"
           className={styles.link}
         >
-          currentText
+          {currentText}
         </a>
       ) : currentText}
     </div>
